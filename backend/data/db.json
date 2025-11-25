@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "local",
+      "points": 0,
+      "trees": 0
+    }
+  ],
+  "tasks": [
+    {
+      "id": "qBVpncRK7",
+      "title": "Test Task",
+      "description": "Homework",
+      "priority": "high",
+      "course": "Math",
+      "status": "todo",
+      "completed": false,
+      "createdAt": "2025-11-25T05:26:44.488Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "7rVMzWrBr",
+      "title": "Note 1",
+      "content": "Study notes",
+      "subject": "Math",
+      "createdAt": "2025-11-25T05:26:59.198Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "nxaVtMjRl",
+      "lengthMin": 25,
+      "type": "focus",
+      "completed": true,
+      "startAt": "2025-11-25T05:27:06.835Z"
+    }
+  ],
+  "calendar": []
+}
